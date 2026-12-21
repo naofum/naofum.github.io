@@ -2,72 +2,379 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-<title>公開アプリ</title>
-<meta name="keywords" content="GogakuDroid,DaisyReader">
-<meta name="description" content="Android apps">
+<title>公開アプリ＆ライブラリー | naofum.github.io</title>
+<meta name="description" content="Androidアプリとオープンソースライブラリーの一覧。Google Playで公開中のAndroidアプリと、GitHubで公開中のJavaライブラリーを紹介しています。">
+<meta name="keywords" content="Android,アプリ,GogakuDroid,AndroidDaisyReader,Minstrel,オープンソース,Java,ライブラリー">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f3f6fa" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c1219" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:title" content="公開アプリ＆ライブラリー | naofum.github.io">
+<meta property="og:description" content="Androidアプリとオープンソースライブラリーの一覧">
+<meta property="og:url" content="https://naofum.github.io/">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div id="outer">
-<header>
-<div class="header-inner">
-<h1>公開アプリ＆ライブラリー</h1>
-<p></p>
-</div>
+<a class="skip-link" href="#main">本文へスキップ</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#top" aria-label="naofum.github.io ページ先頭へ">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="m8 8-4 4 4 4"/><path d="m16 8 4 4-4 4"/><path d="m13.5 5-3 14"/></svg>
+      </span>
+      <span class="brand-text">naofum.github.io</span>
+    </a>
+    <nav class="site-nav" aria-label="ページ内メニュー">
+      <a href="#android-apps"><span class="nav-dot nav-dot-apps" aria-hidden="true"></span>Androidアプリ</a>
+      <a href="#libraries"><span class="nav-dot nav-dot-libs" aria-hidden="true"></span>ライブラリー</a>
+    </nav>
+  </div>
 </header>
-<div id="content">
-<div class="inner">
-<h2>語学ドロイド/GogakuDroid</h2>
-<p>語学講座をダウンロードするAndroidアプリ</p>
-<p><a href="https://play.google.com/store/apps/details?id=com.github.naofum.gogakudroid">ダウンロードはこちら (Google Play)</a></p>
-<p><a href="gogakudroid/privacy.html">プライバシーポリシー</a></p>
-<h2>デイジーリーダー/AndroidDaisyReader</h2>
-<p>Android向けDAISYの再生アプリ。DAISY2.02、DAISY3、EPUB3対応</p>
-<p><a href="https://play.google.com/store/apps/details?id=com.github.naofum.androiddaisyreader">ダウンロードはこちら (Google Play)</a></p>
-<p><a href="androiddaisyreader/privacy.html">プライバシーポリシー</a></p>
-<h2>吟遊詩人</h2>
-<p>Android向けマルチメディアEPUB3（オーディオブック）の再生。DAISY2.02、DAISY3、EPUB3対応</p>
-<p><a href="https://play.google.com/store/apps/details?id=com.github.naofum.minstrel">ダウンロードはこちら (Google Play)</a></p>
-<p><a href="minstrel/privacy.html">プライバシーポリシー</a></p>
-<h2>キッチンタイマー</h2>
-<p>シンプルなAndroidタイマーアプリ。</p>
-<p><a href="https://play.google.com/store/apps/details?id=jp.sourceforge.fosj.kitchentimer">ダウンロードはこちら (Google Play)</a></p>
-<p><a href="kitchentimer/privacy.html">プライバシーポリシー</a></p>
-<h2>トイレの音消し</h2>
-<p>シンプルに水の音を流すAndroidアプリ。</p>
-<p><a href="https://play.google.com/store/apps/details?id=com.googlecode.my_cordova_examples.mytoiletsound">ダウンロードはこちら (Google Play)</a></p>
-<p><a href="toiletsound/privacy.html">プライバシーポリシー</a></p>
-<h2>コミックビューア</h2>
-<p>コミック、PDFなどを表示するシンプルなAndroidアプリ。</p>
-<p><a href="https://play.google.com/store/apps/details?id=p.sourceforge.fosj.androidcomics.acv">ダウンロードはこちら (Google Play)</a></p>
-<p><a href="comicviewer/privacy.html">プライバシーポリシー</a></p>
-<h2>Office to PDF</h2>
-<p>ExcelなどのOffice文書からPDFに変換するライブラリー。Pure Java</p>
-<p><a href="https://github.com/naofum/office2pdf4j">こちら</a></p>
-<h2>Markdown to Word(docx)</h2>
-<p>MarkdownからWord文書に変換するライブラリーとCLI。Pure Java</p>
-<p><a href="https://github.com/naofum/md2doc4j">こちら</a></p>
-<h2>Mermaid for Java</h2>
-<p>Mermaid図の描画, Pure Java</p>
-<p><a href="https://github.com/naofum/mermaid4j">こちら</a></p>
-<h2>Thinreports for Java</h2>
-<p>ThinreportsのテンプレートからPDFを生成するJavaライブラリー</p>
-<p><a href="https://github.com/naofum/thinreports-java">こちら</a></p>
-<h2>COBOL Compiler for Java</h2>
-<p>Javaで動作するCOBOLコンパイラー</p>
-<p><a href="https://github.com/naofum/jcobol">こちら</a></p>
-</div>
-<aside>
-<div class="left-title">Pages</div>
-<div class="link">
-<ul>
-<li>home</li>
-</ul>
-</div>
-</aside>
-</div>
-<footer>© 2014-2026 https://naofum.github.io</footer>
-</div>
+
+<main id="main" tabindex="-1">
+  <section class="hero" id="top" aria-labelledby="site-title">
+    <div class="container hero-inner">
+      <p class="hero-eyebrow">Android Apps &amp; Open Source Libraries</p>
+      <h1 id="site-title">公開アプリ＆<wbr>ライブラリー</h1>
+      <p class="hero-lead">Google Play で公開中の Android アプリと、GitHub で公開しているオープンソースライブラリーの一覧です。</p>
+      <div class="hero-actions">
+        <a class="hero-link accent-apps" href="#android-apps">
+          <span class="hero-link-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg>
+          </span>
+          <span class="hero-link-text">
+            <strong>Androidアプリ</strong>
+            <span>Google Play で配信中</span>
+          </span>
+          <span class="hero-link-count"><span data-count="android-apps">7</span>本</span>
+        </a>
+        <a class="hero-link accent-libs" href="#libraries">
+          <span class="hero-link-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 12 9 5 9-5"/><path d="m3 16 9 5 9-5"/></svg>
+          </span>
+          <span class="hero-link-text">
+            <strong>ライブラリー</strong>
+            <span>GitHub で公開中</span>
+          </span>
+          <span class="hero-link-count"><span data-count="libraries">5</span>本</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-apps accent-apps" id="android-apps" aria-labelledby="apps-heading">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-heading">
+          <span class="section-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg>
+          </span>
+          <div>
+            <p class="section-eyebrow">Android Apps</p>
+            <h2 id="apps-heading">Androidアプリ <span class="count-badge"><span data-count="android-apps">7</span>本</span></h2>
+          </div>
+        </div>
+        <p class="section-desc">Google Play で配信中の Android アプリ一覧です。</p>
+      </div>
+
+      <div class="card-grid">
+        <article class="card">
+          <div class="card-top">
+            <span class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+            </span>
+            <div class="card-title-group">
+              <h3>語学ドロイド</h3>
+              <p class="card-en">GogakuDroid</p>
+            </div>
+          </div>
+          <p class="card-desc">語学講座をダウンロードするAndroidアプリ。</p>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.github.naofum.gogakudroid" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M7 4.8v14.4a1 1 0 0 0 1.53.85l11.2-7.2a1 1 0 0 0 0-1.7l-11.2-7.2A1 1 0 0 0 7 4.8Z"/></svg>
+              <span>Google Play で見る</span><span class="visually-hidden">（新しいタブで開く）</span>
+            </a>
+            <a class="card-sublink" href="gogakudroid/privacy.html">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 5 6v5.5c0 4.2 2.8 7.9 7 9.5 4.2-1.6 7-5.3 7-9.5V6l-7-3Z"/></svg>
+              プライバシーポリシー
+            </a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+            </span>
+            <div class="card-title-group">
+              <h3>デイジーリーダー</h3>
+              <p class="card-en">AndroidDaisyReader</p>
+            </div>
+          </div>
+          <p class="card-desc">Android向けDAISYの再生アプリ。DAISY2.02、DAISY3、EPUB3対応。</p>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.github.naofum.androiddaisyreader" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M7 4.8v14.4a1 1 0 0 0 1.53.85l11.2-7.2a1 1 0 0 0 0-1.7l-11.2-7.2A1 1 0 0 0 7 4.8Z"/></svg>
+              <span>Google Play で見る</span><span class="visually-hidden">（新しいタブで開く）</span>
+            </a>
+            <a class="card-sublink" href="androiddaisyreader/privacy.html">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 5 6v5.5c0 4.2 2.8 7.9 7 9.5 4.2-1.6 7-5.3 7-9.5V6l-7-3Z"/></svg>
+              プライバシーポリシー
+            </a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/></svg>
+            </span>
+            <div class="card-title-group">
+              <h3>吟遊詩人</h3>
+              <p class="card-en">Minstrel</p>
+            </div>
+          </div>
+          <p class="card-desc">Android向けマルチメディアEPUB3（オーディオブック）の再生。DAISY2.02、DAISY3、EPUB3対応。</p>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.github.naofum.minstrel" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M7 4.8v14.4a1 1 0 0 0 1.53.85l11.2-7.2a1 1 0 0 0 0-1.7l-11.2-7.2A1 1 0 0 0 7 4.8Z"/></svg>
+              <span>Google Play で見る</span><span class="visually-hidden">（新しいタブで開く）</span>
+            </a>
+            <a class="card-sublink" href="minstrel/privacy.html">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 5 6v5.5c0 4.2 2.8 7.9 7 9.5 4.2-1.6 7-5.3 7-9.5V6l-7-3Z"/></svg>
+              プライバシーポリシー
+            </a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 9.5v4l2.6 1.8"/><path d="M9.5 2.5h5"/><path d="M12 2.5v3.5"/></svg>
+            </span>
+            <div class="card-title-group">
+              <h3>キッチンタイマー</h3>
+              <p class="card-en">KitchenTimer</p>
+            </div>
+          </div>
+          <p class="card-desc">シンプルなAndroidタイマーアプリ。</p>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=jp.sourceforge.fosj.kitchentimer" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M7 4.8v14.4a1 1 0 0 0 1.53.85l11.2-7.2a1 1 0 0 0 0-1.7l-11.2-7.2A1 1 0 0 0 7 4.8Z"/></svg>
+              <span>Google Play で見る</span><span class="visually-hidden">（新しいタブで開く）</span>
+            </a>
+            <a class="card-sublink" href="kitchentimer/privacy.html">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 5 6v5.5c0 4.2 2.8 7.9 7 9.5 4.2-1.6 7-5.3 7-9.5V6l-7-3Z"/></svg>
+              プライバシーポリシー
+            </a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"/><path d="M9.2 15.5a3 3 0 0 0 2.8 2.4"/></svg>
+            </span>
+            <div class="card-title-group">
+              <h3>トイレの音消し</h3>
+              <p class="card-en">MyToiletSound</p>
+            </div>
+          </div>
+          <p class="card-desc">シンプルに水の音を流すAndroidアプリ。</p>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.googlecode.my_cordova_examples.mytoiletsound" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M7 4.8v14.4a1 1 0 0 0 1.53.85l11.2-7.2a1 1 0 0 0 0-1.7l-11.2-7.2A1 1 0 0 0 7 4.8Z"/></svg>
+              <span>Google Play で見る</span><span class="visually-hidden">（新しいタブで開く）</span>
+            </a>
+            <a class="card-sublink" href="toiletsound/privacy.html">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 5 6v5.5c0 4.2 2.8 7.9 7 9.5 4.2-1.6 7-5.3 7-9.5V6l-7-3Z"/></svg>
+              プライバシーポリシー
+            </a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2.5"/><circle cx="8.5" cy="9.5" r="1.5"/><path d="m20.5 15.5-4.2-4.2a2 2 0 0 0-2.8 0L6 19"/></svg>
+            </span>
+            <div class="card-title-group">
+              <h3>コミックビューア</h3>
+              <p class="card-en">ComicViewer</p>
+            </div>
+          </div>
+          <p class="card-desc">コミック、PDFなどを表示するシンプルなAndroidアプリ。</p>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=jp.sourceforge.fosj.androidcomics.acv" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M7 4.8v14.4a1 1 0 0 0 1.53.85l11.2-7.2a1 1 0 0 0 0-1.7l-11.2-7.2A1 1 0 0 0 7 4.8Z"/></svg>
+              <span>Google Play で見る</span><span class="visually-hidden">（新しいタブで開く）</span>
+            </a>
+            <a class="card-sublink" href="comicviewer/privacy.html">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 5 6v5.5c0 4.2 2.8 7.9 7 9.5 4.2-1.6 7-5.3 7-9.5V6l-7-3Z"/></svg>
+              プライバシーポリシー
+            </a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M6 2.5h12v19l-2-1.5-2 1.5-2-1.5-2 1.5-2-1.5-2 1.5z"/><path d="M9.5 8h5"/><path d="M9.5 12h5"/></svg>
+            </span>
+            <div class="card-title-group">
+              <h3>スマート領収書</h3>
+              <p class="card-en">SmartReceipts</p>
+            </div>
+          </div>
+          <p class="card-desc">レシート・領収書の整理をするためのシンプルなAndroidアプリ。</p>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=jp.sourceforge.fosj.smartreceipts" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M7 4.8v14.4a1 1 0 0 0 1.53.85l11.2-7.2a1 1 0 0 0 0-1.7l-11.2-7.2A1 1 0 0 0 7 4.8Z"/></svg>
+              <span>Google Play で見る</span><span class="visually-hidden">（新しいタブで開く）</span>
+            </a>
+            <a class="card-sublink" href="smartreceipts/privacy.html">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 5 6v5.5c0 4.2 2.8 7.9 7 9.5 4.2-1.6 7-5.3 7-9.5V6l-7-3Z"/></svg>
+              プライバシーポリシー
+            </a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-libs accent-libs" id="libraries" aria-labelledby="libs-heading">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-heading">
+          <span class="section-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 12 9 5 9-5"/><path d="m3 16 9 5 9-5"/></svg>
+          </span>
+          <div>
+            <p class="section-eyebrow">Open Source Libraries</p>
+            <h2 id="libs-heading">ライブラリー <span class="count-badge"><span data-count="libraries">5</span>本</span></h2>
+          </div>
+        </div>
+        <p class="section-desc">GitHub で公開しているオープンソースライブラリー一覧です。</p>
+      </div>
+
+      <div class="card-grid">
+        <article class="card">
+          <div class="card-top">
+            <span class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M14 2.5H6.5a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V8z"/><path d="M14 2.5V8h5.5"/><path d="M8.5 12.5h7"/><path d="M8.5 16.5h4.5"/></svg>
+            </span>
+            <div class="card-title-group">
+              <h3>Office to PDF</h3>
+              <p class="card-en">naofum/office2pdf4j</p>
+            </div>
+          </div>
+          <p class="card-desc">ExcelなどのOffice文書からPDFに変換するライブラリー。</p>
+          <div class="card-tags"><span class="tag">Pure Java</span></div>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="https://github.com/naofum/office2pdf4j" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+              <span>GitHub で見る</span><span class="visually-hidden">（新しいタブで開く）</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M14 2.5H6.5a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V8z"/><path d="M14 2.5V8h5.5"/><path d="m10.5 12-2 2.2 2 2.2"/><path d="m13.5 12 2 2.2-2 2.2"/></svg>
+            </span>
+            <div class="card-title-group">
+              <h3>Markdown to Word(docx)</h3>
+              <p class="card-en">naofum/md2doc4j</p>
+            </div>
+          </div>
+          <p class="card-desc">MarkdownからWord文書に変換するライブラリーとCLI。</p>
+          <div class="card-tags"><span class="tag">Pure Java</span></div>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="https://github.com/naofum/md2doc4j" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+              <span>GitHub で見る</span><span class="visually-hidden">（新しいタブで開く）</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="3" y="3" width="6" height="5" rx="1.5"/><rect x="15" y="3" width="6" height="5" rx="1.5"/><rect x="9" y="16" width="6" height="5" rx="1.5"/><path d="M6 8v4h12V8"/><path d="M12 12v4"/></svg>
+            </span>
+            <div class="card-title-group">
+              <h3>Mermaid for Java</h3>
+              <p class="card-en">naofum/mermaid4j</p>
+            </div>
+          </div>
+          <p class="card-desc">Mermaid図を描画するライブラリー。</p>
+          <div class="card-tags"><span class="tag">Pure Java</span></div>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="https://github.com/naofum/mermaid4j" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+              <span>GitHub で見る</span><span class="visually-hidden">（新しいタブで開く）</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 9.5h18"/><path d="M9.5 9.5V20"/><path d="M9.5 14.75H21"/></svg>
+            </span>
+            <div class="card-title-group">
+              <h3>Thinreports for Java</h3>
+              <p class="card-en">naofum/thinreports-java</p>
+            </div>
+          </div>
+          <p class="card-desc">ThinreportsのテンプレートからPDFを生成するJavaライブラリー。</p>
+          <div class="card-tags"><span class="tag">Java</span></div>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="https://github.com/naofum/thinreports-java" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+              <span>GitHub で見る</span><span class="visually-hidden">（新しいタブで開く）</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="2.5" y="4" width="19" height="16" rx="2.5"/><path d="m7 9.5 3 2.5-3 2.5"/><path d="M12.5 15h4.5"/></svg>
+            </span>
+            <div class="card-title-group">
+              <h3>COBOL Compiler for Java</h3>
+              <p class="card-en">naofum/jcobol</p>
+            </div>
+          </div>
+          <p class="card-desc">Javaで動作するCOBOLコンパイラー。</p>
+          <div class="card-tags"><span class="tag">Java</span></div>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="https://github.com/naofum/jcobol" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+              <span>GitHub で見る</span><span class="visually-hidden">（新しいタブで開く）</span>
+            </a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p class="footer-brand">公開アプリ＆ライブラリー</p>
+    <p class="footer-copy">© 2014–2026 <a href="https://naofum.github.io/">naofum.github.io</a></p>
+  </div>
+</footer>
+
+<script>
+document.querySelectorAll('[data-count]').forEach(function (el) {
+  var cards = document.querySelectorAll('#' + el.getAttribute('data-count') + ' .card');
+  if (cards.length) el.textContent = cards.length;
+});
+</script>
 </body>
 </html>
