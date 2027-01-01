@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://naofum.github.io/sitemap.xml
